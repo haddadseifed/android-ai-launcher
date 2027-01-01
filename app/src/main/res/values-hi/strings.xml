@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">आपका निजी AI स्थान</string>
+    <string name="assistant_hint">माइक पर टैप करें और कुछ बोलें</string>
+    <string name="mic_permission_title">माइक्रोफ़ोन की पहुँच</string>
+    <string name="mic_permission_explanation">माइक्रोफ़ोन का उपयोग केवल तब किया जाता है जब आप माइक पर टैप करते हैं, इस डिवाइस पर आपकी आवाज़ पहचानने के लिए। Android अपनी इंस्टॉल की गई वाक् पहचान सेवा का उपयोग कर सकता है।</string>
+    <string name="continue_label">जारी रखें</string>
+    <string name="speech_no_network">वाक् सेवा से कनेक्ट नहीं हो सका। अपना कनेक्शन जाँचें और फिर से प्रयास करें।</string>
+    <string name="speech_timeout">मुझे समय पर कुछ सुनाई नहीं दिया। माइक पर टैप करें और फिर से प्रयास करें।</string>
+    <string name="auto_return_label">ChatGPT से बाहर निकलने पर होम पर लौटें</string>
+    <string name="search_hint">ऐप्स खोजें…</string>
+    <string name="microphone">माइक्रोफ़ोन</string>
+    <string name="open_chatgpt_voice">ChatGPT खोलें</string>
+    <string name="cannot_open_app">यह ऐप नहीं खोला जा सका</string>
+    <string name="mic_permission_needed">ध्वनि इनपुट के लिए माइक्रोफ़ोन की अनुमति आवश्यक है</string>
+    <string name="speech_unavailable">इस डिवाइस पर वाक् पहचान उपलब्ध नहीं है</string>
+    <string name="did_not_hear">मैं समझ नहीं पाया। फिर से प्रयास करें।</string>
+    <string name="heard_you">मैंने सुना: %1$s</string>
+    <string name="speech_error">ध्वनि इनपुट समाप्त हो गया। फिर से प्रयास करें।</string>
+    <string name="chatgpt_not_installed">ध्वनि मोड का उपयोग करने के लिए ChatGPT ऐप इंस्टॉल करें।</string>
+    <string name="enable_accessibility_first">पहले एक्सेसिबिलिटी सेटिंग्स में NotDollar होम सहायक चालू करें।</string>
+    <string name="accessibility_service_name">NotDollar होम सहायक</string>
+    <string name="accessibility_service_description">लॉन्चर नेविगेशन के लिए वैकल्पिक सहायक। इसे एक्सेसिबिलिटी सेटिंग्स में चालू करें।</string>
+</resources>
