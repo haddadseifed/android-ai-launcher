@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">Tu espacio personal de IA</string>
+    <string name="assistant_hint">Toca el micrófono y di algo</string>
+    <string name="mic_permission_title">Acceso al micrófono</string>
+    <string name="mic_permission_explanation">El micrófono solo se usa cuando tocas el micro, para reconocer tu voz en este dispositivo. Android puede usar su servicio de reconocimiento de voz instalado.</string>
+    <string name="continue_label">Continuar</string>
+    <string name="speech_no_network">No se pudo conectar con el servicio de voz. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="speech_timeout">No escuché nada a tiempo. Toca el micrófono e inténtalo de nuevo.</string>
+    <string name="auto_return_label">Volver al inicio al salir de ChatGPT</string>
+    <string name="search_hint">Buscar aplicaciones…</string>
+    <string name="microphone">Micrófono</string>
+    <string name="open_chatgpt_voice">Abrir ChatGPT</string>
+    <string name="cannot_open_app">No se pudo abrir esta aplicación</string>
+    <string name="mic_permission_needed">Se necesita el permiso del micrófono para la entrada de voz</string>
+    <string name="speech_unavailable">El reconocimiento de voz no está disponible en este dispositivo</string>
+    <string name="did_not_hear">No te entendí. Inténtalo de nuevo.</string>
+    <string name="heard_you">Escuché: %1$s</string>
+    <string name="speech_error">La entrada de voz ha terminado. Inténtalo de nuevo.</string>
+    <string name="chatgpt_not_installed">Instala la aplicación ChatGPT para usar su modo de voz.</string>
+    <string name="enable_accessibility_first">Activa primero el ayudante de inicio NotDollar en los ajustes de accesibilidad.</string>
+    <string name="accessibility_service_name">Ayudante de inicio NotDollar</string>
+    <string name="accessibility_service_description">Ayudante opcional para la navegación del lanzador. Actívalo en los ajustes de accesibilidad.</string>
+</resources>
