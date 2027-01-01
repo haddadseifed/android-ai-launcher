@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">مساحتك الذكية الشخصية</string>
+    <string name="assistant_hint">اضغط على الميكروفون وقل شيئاً</string>
+    <string name="mic_permission_title">الوصول إلى الميكروفون</string>
+    <string name="mic_permission_explanation">يُستخدم الميكروفون فقط عندما تضغط عليه، للتعرّف على كلامك على هذا الجهاز. قد يستخدم Android خدمة التعرّف على الكلام المثبّتة.</string>
+    <string name="continue_label">متابعة</string>
+    <string name="speech_no_network">تعذّر الاتصال بخدمة الكلام. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="speech_timeout">لم أسمع شيئاً في الوقت المحدد. اضغط على الميكروفون وحاول مرة أخرى.</string>
+    <string name="auto_return_label">العودة إلى الرئيسية عند مغادرة ChatGPT</string>
+    <string name="search_hint">ابحث في التطبيقات…</string>
+    <string name="microphone">الميكروفون</string>
+    <string name="open_chatgpt_voice">افتح ChatGPT</string>
+    <string name="cannot_open_app">تعذّر فتح هذا التطبيق</string>
+    <string name="mic_permission_needed">إذن الميكروفون مطلوب للإدخال الصوتي</string>
+    <string name="speech_unavailable">التعرّف على الكلام غير متاح على هذا الجهاز</string>
+    <string name="did_not_hear">لم أفهم ما قلته. حاول مرة أخرى.</string>
+    <string name="heard_you">سمعت: %1$s</string>
+    <string name="speech_error">انتهى الإدخال الصوتي. حاول مرة أخرى.</string>
+    <string name="chatgpt_not_installed">ثبّت تطبيق ChatGPT لاستخدام الوضع الصوتي.</string>
+    <string name="enable_accessibility_first">فعّل مساعد NotDollar للرئيسية في إعدادات إمكانية الوصول أولاً.</string>
+    <string name="accessibility_service_name">مساعد NotDollar للرئيسية</string>
+    <string name="accessibility_service_description">مساعد اختياري للتنقل في اللانشر. فعّله في إعدادات إمكانية الوصول.</string>
+</resources>
