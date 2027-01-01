@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">Votre espace IA personnel</string>
+    <string name="assistant_hint">Touchez le micro et dites quelque chose</string>
+    <string name="mic_permission_title">Accès au microphone</string>
+    <string name="mic_permission_explanation">Le microphone n&apos;est utilisé que lorsque vous touchez le micro, pour reconnaître votre voix sur cet appareil. Android peut utiliser son service de reconnaissance vocale installé.</string>
+    <string name="continue_label">Continuer</string>
+    <string name="speech_no_network">Impossible de se connecter au service vocal. Vérifiez votre connexion et réessayez.</string>
+    <string name="speech_timeout">Je n&apos;ai rien entendu à temps. Touchez le micro et réessayez.</string>
+    <string name="auto_return_label">Revenir à l&apos;accueil en quittant ChatGPT</string>
+    <string name="search_hint">Rechercher des applications…</string>
+    <string name="microphone">Microphone</string>
+    <string name="open_chatgpt_voice">Ouvrir ChatGPT</string>
+    <string name="cannot_open_app">Impossible d&apos;ouvrir cette application</string>
+    <string name="mic_permission_needed">L&apos;autorisation du microphone est nécessaire pour la saisie vocale</string>
+    <string name="speech_unavailable">La reconnaissance vocale n&apos;est pas disponible sur cet appareil</string>
+    <string name="did_not_hear">Je n&apos;ai pas compris. Réessayez.</string>
+    <string name="heard_you">J&apos;ai entendu : %1$s</string>
+    <string name="speech_error">La saisie vocale est terminée. Réessayez.</string>
+    <string name="chatgpt_not_installed">Installez l&apos;application ChatGPT pour utiliser son mode vocal.</string>
+    <string name="enable_accessibility_first">Activez d&apos;abord l&apos;assistant d&apos;accueil NotDollar dans les paramètres d&apos;accessibilité.</string>
+    <string name="accessibility_service_name">Assistant d&apos;accueil NotDollar</string>
+    <string name="accessibility_service_description">Assistant facultatif pour la navigation dans le lanceur. Activez-le dans les paramètres d&apos;accessibilité.</string>
+</resources>
