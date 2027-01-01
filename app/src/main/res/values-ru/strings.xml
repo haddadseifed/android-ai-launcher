@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">Ваше личное пространство ИИ</string>
+    <string name="assistant_hint">Нажмите на микрофон и скажите что-нибудь</string>
+    <string name="mic_permission_title">Доступ к микрофону</string>
+    <string name="mic_permission_explanation">Микрофон используется только когда вы нажимаете на него, чтобы распознать вашу речь на этом устройстве. Android может использовать установленную службу распознавания речи.</string>
+    <string name="continue_label">Продолжить</string>
+    <string name="speech_no_network">Не удалось подключиться к службе распознавания речи. Проверьте соединение и попробуйте снова.</string>
+    <string name="speech_timeout">Я ничего не услышал вовремя. Нажмите на микрофон и попробуйте снова.</string>
+    <string name="auto_return_label">Возвращаться на главный экран при выходе из ChatGPT</string>
+    <string name="search_hint">Поиск приложений…</string>
+    <string name="microphone">Микрофон</string>
+    <string name="open_chatgpt_voice">Открыть ChatGPT</string>
+    <string name="cannot_open_app">Не удалось открыть это приложение</string>
+    <string name="mic_permission_needed">Для голосового ввода требуется разрешение на микрофон</string>
+    <string name="speech_unavailable">Распознавание речи недоступно на этом устройстве</string>
+    <string name="did_not_hear">Я не расслышал. Попробуйте снова.</string>
+    <string name="heard_you">Я услышал: %1$s</string>
+    <string name="speech_error">Голосовой ввод завершён. Попробуйте снова.</string>
+    <string name="chatgpt_not_installed">Установите приложение ChatGPT, чтобы использовать голосовой режим.</string>
+    <string name="enable_accessibility_first">Сначала включите помощник главного экрана NotDollar в настройках специальных возможностей.</string>
+    <string name="accessibility_service_name">Помощник главного экрана NotDollar</string>
+    <string name="accessibility_service_description">Необязательный помощник для навигации в лаунчере. Включите его в настройках специальных возможностей.</string>
+</resources>
