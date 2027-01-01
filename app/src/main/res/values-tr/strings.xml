@@ -11,10 +11,10 @@
     <string name="continue_label">Devam et</string>
     <string name="speech_no_network">Konuşma hizmetine bağlanılamadı. Bağlantınızı kontrol edip yeniden deneyin.</string>
     <string name="speech_timeout">Zamanında bir şey duyamadım. Mikrofona dokunun ve yeniden deneyin.</string>
-    <string name="auto_return_label">ChatGPT&apos;den çıkınca ana ekrana dön</string>
+    <string name="auto_return_label">ChatGPT\'den çıkınca ana ekrana dön</string>
     <string name="search_hint">Uygulama ara…</string>
     <string name="microphone">Mikrofon</string>
-    <string name="open_chatgpt_voice">ChatGPT&apos;yi aç</string>
+    <string name="open_chatgpt_voice">ChatGPT\'yi aç</string>
     <string name="cannot_open_app">Bu uygulama açılamadı</string>
     <string name="mic_permission_needed">Sesli giriş için mikrofon izni gereklidir</string>
     <string name="speech_unavailable">Konuşma tanıma bu cihazda kullanılamıyor</string>
