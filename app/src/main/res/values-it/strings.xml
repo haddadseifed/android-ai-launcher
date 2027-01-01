@@ -5,7 +5,7 @@
     <string name="bot_formula">Muse AI + Grok</string>
     <string name="made_by">صنعه seif eddine haddad</string>
     <string name="greeting">Il tuo spazio IA personale</string>
-    <string name="assistant_hint">Tocca il microfono e di&apos; qualcosa</string>
+    <string name="assistant_hint">Tocca il microfono e di\' qualcosa</string>
     <string name="mic_permission_title">Accesso al microfono</string>
     <string name="mic_permission_explanation">Il microfono viene usato solo quando tocchi il microfono, per riconoscere la tua voce su questo dispositivo. Android potrebbe usare il servizio di riconoscimento vocale installato.</string>
     <string name="continue_label">Continua</string>
@@ -16,13 +16,13 @@
     <string name="microphone">Microfono</string>
     <string name="open_chatgpt_voice">Apri ChatGPT</string>
     <string name="cannot_open_app">Impossibile aprire questa app</string>
-    <string name="mic_permission_needed">Per l&apos;input vocale è necessaria l&apos;autorizzazione al microfono</string>
+    <string name="mic_permission_needed">Per l\'input vocale è necessaria l\'autorizzazione al microfono</string>
     <string name="speech_unavailable">Il riconoscimento vocale non è disponibile su questo dispositivo</string>
     <string name="did_not_hear">Non ho capito. Riprova.</string>
     <string name="heard_you">Ho sentito: %1$s</string>
-    <string name="speech_error">L&apos;input vocale è terminato. Riprova.</string>
-    <string name="chatgpt_not_installed">Installa l&apos;app ChatGPT per usare la modalità vocale.</string>
-    <string name="enable_accessibility_first">Attiva prima l&apos;assistente Home NotDollar nelle impostazioni di accessibilità.</string>
+    <string name="speech_error">L\'input vocale è terminato. Riprova.</string>
+    <string name="chatgpt_not_installed">Installa l\'app ChatGPT per usare la modalità vocale.</string>
+    <string name="enable_accessibility_first">Attiva prima l\'assistente Home NotDollar nelle impostazioni di accessibilità.</string>
     <string name="accessibility_service_name">Assistente Home NotDollar</string>
     <string name="accessibility_service_description">Assistente facoltativo per la navigazione nel launcher. Attivalo nelle impostazioni di accessibilità.</string>
 </resources>
