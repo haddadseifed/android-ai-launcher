@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NotDollar AI Launcher</string>
+    <string name="greeting">Your personal AI space</string>
+    <string name="assistant_hint">Tap the mic and say something</string>
+    <string name="mic_permission_title">Microphone access</string>
+    <string name="mic_permission_explanation">The microphone is used only when you tap the mic, to recognize your speech on this device. Android may use its installed speech service.</string>
+    <string name="continue_label">Continue</string>
+    <string name="speech_no_network">Speech service could not connect. Check your connection or try again.</string>
+    <string name="speech_timeout">I did not hear anything in time. Tap the mic and try again.</string>
+    <string name="auto_return_label">Return home when leaving ChatGPT</string>
+    <string name="search_hint">Search apps… / ابحث عن تطبيق</string>
+    <string name="microphone">Microphone / الميكروفون</string>
+    <string name="open_chatgpt_voice">Open ChatGPT · افتح ChatGPT</string>
+    <string name="cannot_open_app">Could not open this app</string>
+    <string name="mic_permission_needed">Microphone permission is needed for speech input</string>
+    <string name="speech_unavailable">Speech recognition is unavailable on this device</string>
+    <string name="did_not_hear">I did not catch that. Try again.</string>
+    <string name="heard_you">I heard: %1$s</string>
+    <string name="speech_error">Speech input ended. Please try again.</string>
+    <string name="chatgpt_not_installed">Install the ChatGPT app to use its voice mode.</string>
+    <string name="enable_accessibility_first">Enable NotDollar home helper in Accessibility settings first.</string>
+    <string name="accessibility_service_name">NotDollar home helper</string>
+    <string name="accessibility_service_description">Optional helper for launcher navigation. Enable in Accessibility settings.</string>
+</resources>
