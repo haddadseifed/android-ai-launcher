@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">您的个人 AI 空间</string>
+    <string name="assistant_hint">点按麦克风并说点什么</string>
+    <string name="mic_permission_title">麦克风权限</string>
+    <string name="mic_permission_explanation">仅当您点按麦克风时才会使用麦克风，用于识别您在这台设备上的语音。Android 可能会使用已安装的语音识别服务。</string>
+    <string name="continue_label">继续</string>
+    <string name="speech_no_network">无法连接到语音服务。请检查网络连接，然后重试。</string>
+    <string name="speech_timeout">我没有及时听到任何声音。请点按麦克风，然后重试。</string>
+    <string name="auto_return_label">离开 ChatGPT 时返回主屏幕</string>
+    <string name="search_hint">搜索应用…</string>
+    <string name="microphone">麦克风</string>
+    <string name="open_chatgpt_voice">打开 ChatGPT</string>
+    <string name="cannot_open_app">无法打开此应用</string>
+    <string name="mic_permission_needed">语音输入需要麦克风权限</string>
+    <string name="speech_unavailable">此设备不支持语音识别</string>
+    <string name="did_not_hear">我没听清。请重试。</string>
+    <string name="heard_you">我听到的是：%1$s</string>
+    <string name="speech_error">语音输入已结束。请重试。</string>
+    <string name="chatgpt_not_installed">请安装 ChatGPT 应用以使用语音模式。</string>
+    <string name="enable_accessibility_first">请先在无障碍设置中启用 NotDollar 主屏幕助手。</string>
+    <string name="accessibility_service_name">NotDollar 主屏幕助手</string>
+    <string name="accessibility_service_description">用于启动器导航的可选助手。请在无障碍设置中启用。</string>
+</resources>
