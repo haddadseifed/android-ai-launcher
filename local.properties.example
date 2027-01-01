@@ -1,0 +1,3 @@
+# انسخ هذا الملف إلى local.properties ثم ضع مسار Android SDK الموجود على جهازك.
+# Example only; replace with your own installed Android SDK path.
+sdk.dir=/path/to/your/Android/Sdk
