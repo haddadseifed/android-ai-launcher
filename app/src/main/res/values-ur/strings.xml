@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">آپ کی ذاتی AI جگہ</string>
+    <string name="assistant_hint">مائیک پر ٹیپ کریں اور کچھ کہیں</string>
+    <string name="mic_permission_title">مائیکروفون تک رسائی</string>
+    <string name="mic_permission_explanation">مائیکروفون صرف اس وقت استعمال ہوتا ہے جب آپ مائیک پر ٹیپ کرتے ہیں، تاکہ اس ڈیوائس پر آپ کی آواز پہچانی جا سکے۔ Android اپنی نصب شدہ آواز کی شناخت کی خدمت استعمال کر سکتا ہے۔</string>
+    <string name="continue_label">جاری رکھیں</string>
+    <string name="speech_no_network">آواز کی خدمت سے منسلک نہیں ہو سکا۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="speech_timeout">مجھے وقت پر کچھ سنائی نہیں دیا۔ مائیک پر ٹیپ کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="auto_return_label">ChatGPT سے نکلتے ہی ہوم پر واپس جائیں</string>
+    <string name="search_hint">ایپس تلاش کریں…</string>
+    <string name="microphone">مائیکروفون</string>
+    <string name="open_chatgpt_voice">ChatGPT کھولیں</string>
+    <string name="cannot_open_app">یہ ایپ نہیں کھولی جا سکی</string>
+    <string name="mic_permission_needed">صوتی ان پٹ کے لیے مائیکروفون کی اجازت درکار ہے</string>
+    <string name="speech_unavailable">اس ڈیوائس پر آواز کی شناخت دستیاب نہیں ہے</string>
+    <string name="did_not_hear">میں سمجھ نہیں پایا۔ دوبارہ کوشش کریں۔</string>
+    <string name="heard_you">میں نے سنا: %1$s</string>
+    <string name="speech_error">صوتی ان پٹ ختم ہو گیا۔ دوبارہ کوشش کریں۔</string>
+    <string name="chatgpt_not_installed">صوتی موڈ استعمال کرنے کے لیے ChatGPT ایپ انسٹال کریں۔</string>
+    <string name="enable_accessibility_first">پہلے رسائی کی ترتیبات میں NotDollar ہوم مددگار فعال کریں۔</string>
+    <string name="accessibility_service_name">NotDollar ہوم مددگار</string>
+    <string name="accessibility_service_description">لانچر نیویگیشن کے لیے اختیاری مددگار۔ اسے رسائی کی ترتیبات میں فعال کریں۔</string>
+</resources>
