@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">Dein persönlicher KI-Bereich</string>
+    <string name="assistant_hint">Tippe auf das Mikrofon und sag etwas</string>
+    <string name="mic_permission_title">Mikrofonzugriff</string>
+    <string name="mic_permission_explanation">Das Mikrofon wird nur verwendet, wenn du auf das Mikro tippst, um deine Sprache auf diesem Gerät zu erkennen. Android verwendet möglicherweise den installierten Spracherkennungsdienst.</string>
+    <string name="continue_label">Weiter</string>
+    <string name="speech_no_network">Der Sprachdienst konnte nicht verbunden werden. Prüfe deine Verbindung und versuche es erneut.</string>
+    <string name="speech_timeout">Ich habe rechtzeitig nichts gehört. Tippe auf das Mikrofon und versuche es erneut.</string>
+    <string name="auto_return_label">Zum Startbildschirm zurückkehren, wenn ChatGPT verlassen wird</string>
+    <string name="search_hint">Apps suchen…</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="open_chatgpt_voice">ChatGPT öffnen</string>
+    <string name="cannot_open_app">Diese App konnte nicht geöffnet werden</string>
+    <string name="mic_permission_needed">Für die Spracheingabe ist die Mikrofonberechtigung erforderlich</string>
+    <string name="speech_unavailable">Spracherkennung ist auf diesem Gerät nicht verfügbar</string>
+    <string name="did_not_hear">Ich habe dich nicht verstanden. Versuche es erneut.</string>
+    <string name="heard_you">Ich habe gehört: %1$s</string>
+    <string name="speech_error">Die Spracheingabe ist beendet. Versuche es erneut.</string>
+    <string name="chatgpt_not_installed">Installiere die ChatGPT-App, um ihren Sprachmodus zu nutzen.</string>
+    <string name="enable_accessibility_first">Aktiviere zuerst den NotDollar-Startassistenten in den Bedienungshilfen.</string>
+    <string name="accessibility_service_name">NotDollar-Startassistent</string>
+    <string name="accessibility_service_description">Optionaler Assistent für die Launcher-Navigation. Aktiviere ihn in den Bedienungshilfen.</string>
+</resources>
