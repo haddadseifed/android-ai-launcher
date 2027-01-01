@@ -10,6 +10,7 @@
     </LinearLayout>
     <com.notdollar.ailauncher.CharacterView android:id="@+id/characterView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.25" android:minHeight="190dp" />
     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/bot_name" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold" android:gravity="center_horizontal" android:paddingTop="4dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/bot_formula" android:textColor="@color/accent" android:textSize="13sp" android:gravity="center_horizontal" />
     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/made_by" android:textColor="@color/soft_white" android:textSize="12sp" android:gravity="center_horizontal" android:paddingBottom="2dp" />
     <TextView android:id="@+id/replyText" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/assistant_hint" android:textColor="@color/soft_white" android:textSize="14sp" android:padding="6dp" />
     <TextView android:id="@+id/chatgptButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="9dp" android:text="@string/open_chatgpt_voice" android:textColor="@color/accent" android:textSize="14sp" />
