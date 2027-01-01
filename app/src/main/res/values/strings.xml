@@ -1,5 +1,7 @@
 <resources>
-    <string name="app_name">NotDollar AI Launcher</string>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
     <string name="greeting">Your personal AI space</string>
     <string name="assistant_hint">Tap the mic and say something</string>
     <string name="mic_permission_title">Microphone access</string>
