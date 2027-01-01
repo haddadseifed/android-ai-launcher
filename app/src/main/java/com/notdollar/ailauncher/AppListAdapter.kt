@@ -13,7 +13,6 @@ import android.widget.BaseAdapter
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import android.os.Process
 import java.util.Locale
 
 data class AppEntry(val label: String, val icon: Drawable, val launchIntent: Intent)
@@ -25,7 +24,7 @@ class AppListAdapter(private val context: Context, private val onClick: (AppEntr
         all = items.mapNotNull { info ->
             val intent = context.packageManager.getLaunchIntentForPackage(info.applicationInfo.packageName) ?:
                 Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setComponent(info.componentName)
-            try { AppEntry(info.label?.toString() ?: info.applicationInfo.packageName, info.getBadgedIcon(Process.myUserHandle()), intent) }
+            try { AppEntry(info.label?.toString() ?: info.applicationInfo.packageName, info.getBadgedIcon(context.resources.displayMetrics.densityDpi), intent) }
             catch (_: Exception) { null }
         }.distinctBy { it.launchIntent.component?.packageName }.sortedBy { it.label.lowercase(Locale.getDefault()) }
         shown = all; notifyDataSetChanged()
