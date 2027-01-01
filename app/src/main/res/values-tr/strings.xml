@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotDollar Bot</string>
+    <string name="bot_name">notdollar</string>
+    <string name="bot_formula">Muse AI + Grok</string>
+    <string name="made_by">صنعه seif eddine haddad</string>
+    <string name="greeting">Kişisel yapay zekâ alanınız</string>
+    <string name="assistant_hint">Mikrofona dokunun ve bir şey söyleyin</string>
+    <string name="mic_permission_title">Mikrofon erişimi</string>
+    <string name="mic_permission_explanation">Mikrofon yalnızca mikrofona dokunduğunuzda, bu cihazdaki konuşmanızı tanımak için kullanılır. Android, yüklü konuşma tanıma hizmetini kullanabilir.</string>
+    <string name="continue_label">Devam et</string>
+    <string name="speech_no_network">Konuşma hizmetine bağlanılamadı. Bağlantınızı kontrol edip yeniden deneyin.</string>
+    <string name="speech_timeout">Zamanında bir şey duyamadım. Mikrofona dokunun ve yeniden deneyin.</string>
+    <string name="auto_return_label">ChatGPT&apos;den çıkınca ana ekrana dön</string>
+    <string name="search_hint">Uygulama ara…</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="open_chatgpt_voice">ChatGPT&apos;yi aç</string>
+    <string name="cannot_open_app">Bu uygulama açılamadı</string>
+    <string name="mic_permission_needed">Sesli giriş için mikrofon izni gereklidir</string>
+    <string name="speech_unavailable">Konuşma tanıma bu cihazda kullanılamıyor</string>
+    <string name="did_not_hear">Anlayamadım. Yeniden deneyin.</string>
+    <string name="heard_you">Duydum: %1$s</string>
+    <string name="speech_error">Sesli giriş sona erdi. Yeniden deneyin.</string>
+    <string name="chatgpt_not_installed">Sesli modu kullanmak için ChatGPT uygulamasını yükleyin.</string>
+    <string name="enable_accessibility_first">Önce Erişilebilirlik ayarlarında NotDollar ana ekran yardımcısını etkinleştirin.</string>
+    <string name="accessibility_service_name">NotDollar ana ekran yardımcısı</string>
+    <string name="accessibility_service_description">Başlatıcıda gezinmek için isteğe bağlı yardımcı. Erişilebilirlik ayarlarında etkinleştirin.</string>
+</resources>
